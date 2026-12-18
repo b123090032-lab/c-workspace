@@ -1,0 +1,21 @@
+{
+  "name": "C Workspace",
+  "image": "mcr.microsoft.com/devcontainers/cpp:1-debian-12",
+  "postCreateCommand": "gcc --version && gdb --version",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "GitHub.copilot"
+      ],
+      "settings": {
+        "editor.inlineSuggest.enabled": false,
+        "github.copilot.enable": {
+          "*": true
+        },
+        "chat.commandCenter.enabled": false,
+        "workbench.activityBar.location": "default"
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": {
+    "*": true
+  },
+  "chat.commandCenter.enabled": false,
+  "workbench.activityBar.location": "default"
+}
